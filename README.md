@@ -6,7 +6,7 @@
 
 ---
 
-## 🛠 System Overview
+## System Overview
 
 The system consists of three primary layers:
 
@@ -29,7 +29,7 @@ The robotic arm is controlled via **ROS2 Jazzy** and **MoveIt2** for path planni
 
 ---
 
-## 📄 Publication & Citation
+## Publication & Citation
 
 This project has been peer-reviewed and published in the *EPJ Web of Conferences*.
 
@@ -57,7 +57,7 @@ If you use this work or codebase in your research, please use the following cita
 
 ---
 
-## 📸 Media Gallery
+## Media Gallery
 
 ![Exploded view](Media/exploded_view.jpeg)
 
@@ -67,7 +67,7 @@ If you use this work or codebase in your research, please use the following cita
 
 ---
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### Software Requirements
 
@@ -82,12 +82,3 @@ If you use this work or codebase in your research, please use the following cita
 * **Official ROS Documentation:** [ROS Wiki](https://wiki.ros.org/)
 * **MoveIt2 Tutorials:** [Setup Assistant Guide](https://moveit.picknik.ai/main/doc/examples/setup_assistant/setup_assistant_tutorial.html)
 * **CAD Models:** [GrabCAD Library](https://grabcad.com/library)
-
----
-
-## 👥 Contributors
-
-* **Balaji V. M.** ([@balaji-vm-official](https://www.google.com/search?q=https://github.com/balaji-vm-official))
-* **Ponnarasan S. A.**
-* **Srinivasan K.**
-* **Supervisor:** Mr. K.K. Manivannan (Assistant Professor, Mechatronics Engineering)
